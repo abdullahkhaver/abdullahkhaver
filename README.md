@@ -9,7 +9,7 @@
   <img src="https://komarev.com/ghpvc/?username=abdullahkhaver&label=Profile%20Views&color=0ea5e9&style=for-the-badge" alt="Profile Views" />
   <img src="https://img.shields.io/badge/From-Pakistan-006600?style=for-the-badge&logo=github" alt="Location" />
   <img src="https://img.shields.io/badge/Status-Building%20Securely-8b5cf6?style=for-the-badge" alt="Status" />
-  <img src="https://img.shields.io/badge/Experience-3%2B%20Years-22c55e?style=for-the-badge" alt="Experience" />
+  <img src="https://img.shields.io/badge/Experience-5%2B%20Years-22c55e?style=for-the-badge" alt="Experience" />
 </p>
 
 ---
